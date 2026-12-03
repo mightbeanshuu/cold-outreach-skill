@@ -1,0 +1,34 @@
+company	first	email	kind	src
+NextHop AI	Vijay	vijayk@nexthop.ai	eng	snov
+NextHop AI	Dipanjan	dipanjan@nexthop.ai	eng	snov
+NextHop AI	Chinmoy	chinmoy@nexthop.ai	eng	snov
+NextHop AI	Satishkumar	satishkumar@nexthop.ai	eng	snov
+NextHop AI	Jigar	jigar@nexthop.ai	hr	snov
+NextHop AI	Neha	neha@nexthop.ai	hr	snov
+Blue Yonder	Nivedhidha	nivedhidha.ponmani@blueyonder.com	hr	conv
+Blue Yonder	Lakhwa	lakhwa.dewadiya@blueyonder.com	hr	conv
+Blue Yonder	Nishita	nishita.gurjar@blueyonder.com	hr	conv
+Blue Yonder	Vijay	vijay.mohan@blueyonder.com	eng	conv
+Blue Yonder	Sameer	sameer.tiwari@blueyonder.com	eng	conv
+Blue Yonder	Nikhil	nikhil.scaria@blueyonder.com	eng	conv
+Blue Yonder	Arpit	arpit.disawal@blueyonder.com	eng	conv
+Blue Yonder	Sreenivasulu	sreenivasulu.gundlapalli@blueyonder.com	eng	conv
+lastminute.com	Punam	punam.jain@lastminute.com	hr	published
+lastminute.com	Lekhashree	lekhashree.n@lastminute.com	hr	published
+lastminute.com	Shubham	shubham.arora@lastminute.com	hr	conv
+lastminute.com	Lalitha	lalitha.swaminathan@lastminute.com	eng	conv
+lastminute.com	PhaniChandra	phanichandra.devavarapu@lastminute.com	eng	conv
+lastminute.com	Akhil	akhil.nambiath@lastminute.com	eng	conv
+Ringg AI	Siddharth	sid@ringg.ai	eng	published
+Ringg AI	Kali	kali@ringg.ai	eng	published
+Ringg AI	Anjul	anjul@ringg.ai	eng	published
+Ringg AI	Utkarsh	utkarsh@ringg.ai	eng	conv
+Ringg AI	Sarath	sarath@ringg.ai	eng	conv
+Ringg AI	Ali	ali@ringg.ai	eng	conv
+Ringg AI	Vanishree	vani@ringg.ai	hr	conv
+Transak	Debajit	debajit@transak.com	eng	commit
+Transak	Chandrasekar	chandrasekar@transak.com	eng	commit
+Transak	Shashank	shashank@transak.com	eng	commit
+Transak	Vivek	vivek@transak.com	eng	conv
+Transak	Aditya	aditya@transak.com	eng	conv
+Transak	Shefali	shefali@transak.com	hr	conv
